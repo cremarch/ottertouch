@@ -9,7 +9,7 @@ Move the pointer, click, drag, scroll, zoom, rotate, and switch spaces with thre
 ## Get started
 
 1. Install OtterTouch on your iPhone. *(Coming soon to the App Store)*
-2. Install the free OtterTouch app on your Mac. *(Download coming soon)*
+2. [Download the free OtterTouch app for Mac](https://github.com/cremarch/ottertouch/releases/latest/download/OtterTouch.zip), open the zip, and move OtterTouch to your Applications folder.
 3. Open it on your Mac and allow it to control the Mac, then choose **Reopen**.
 4. Choose **Add iPhone** and scan the QR code with your iPhone.
 

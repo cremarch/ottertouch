@@ -9,7 +9,7 @@
 ## 使い始める
 
 1. iPhoneにOtterTouchを入れます。(App Storeで公開準備中)
-2. Macに無料のOtterTouchを入れます。(ダウンロードは準備中)
+2. [Mac用のOtterTouch（無料）をダウンロード](https://github.com/cremarch/ottertouch/releases/latest/download/OtterTouch.zip)し、zipを開いて、OtterTouchを「アプリケーション」フォルダに移します。
 3. Macで開いて操作を許可し、**「開き直す」**を押します。
 4. **「iPhoneを追加」**を押し、表示されたQRコードをiPhoneで読み取ります。
 
