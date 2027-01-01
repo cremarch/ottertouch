@@ -1,27 +1,27 @@
 # Privacy Policy / プライバシーポリシー
 
-Effective December 30, 2026 / 2026年12月30日 施行
+Effective January 2, 2027 / 2027年1月2日 施行
 
 ## English
 
-This policy covers OtterTouch for iPhone and OtterTouch for Mac.
+This policy covers OtterTouch for iPhone.
 
-- **We collect nothing.** The apps collect no personal information or usage data, send nothing to the developer or any outside server, and have no ads or analytics.
-- **Between your devices.** Finger positions, your speed settings and your iPhone's name go only to the Mac you paired with. The connection is encrypted and direct.
-- **Camera.** Used only to scan the QR code on your Mac. Images are never saved or sent.
-- **Stored on your devices.** The connection key, your settings and the names of paired iPhones stay on your iPhone and Mac. Removing an iPhone in the Mac menu makes its key useless.
+- **We collect nothing.** The app collects no personal information or usage data, sends nothing to the developer or any outside server, and has no ads or analytics.
+- **What goes to your device.** Pointer movement, clicks, scrolling and typing go directly over Bluetooth, only to the iPad or Mac you chose to use. The connection is encrypted. What you type is never stored.
+- **Bluetooth.** Used only to find and connect to nearby devices. Nearby devices can see this iPhone while the app is open. Your location is never determined.
+- **Stored on your iPhone.** The names and identifiers of the devices you added, and your settings, are stored on your iPhone and removed with the app. To undo pairing, use Settings → Bluetooth on both devices.
 - **Email.** If you write to us, we use your address and message only to reply.
 
 Questions: [info@cremarch.com](mailto:info@cremarch.com)
 
 ## 日本語
 
-iPhone用とMac用のOtterTouchに適用します。
+iPhone用のOtterTouchに適用します。
 
 - **何も集めません。** 個人情報や利用状況を集めず、開発者や外部のサーバーへの送信、広告、解析もありません。
-- **端末どうしの通信。** 指の位置、速さの設定、iPhoneの名前を、ペアリングしたMacにだけ送ります。通信は暗号化し、直接やり取りします。
-- **カメラ。** Macに表示されたQRコードを読み取るためだけに使います。画像は保存も送信もしません。
-- **端末に保存する情報。** 接続用の鍵、設定、登録したiPhoneの名前を、iPhoneとMacの中に保存します。Macのメニューで登録を解除すると、その鍵は使えなくなります。
+- **機器に送る情報。** ポインタの動き、クリック、スクロール、入力した文字を、「この機器を使う」と選んだiPadやMacにだけ、Bluetoothで直接送ります。通信は暗号化します。入力した文字は保存しません。
+- **Bluetooth。** 近くの機器を探し、つなぐためだけに使います。アプリを開いている間、周りの機器からこのiPhoneが見えます。位置は調べません。
+- **iPhoneに保存する情報。** 追加した機器の名前と識別番号、アプリの設定を、iPhoneの中に保存します。アプリを削除すると消えます。ペアリングの登録は、iPhoneと相手の「設定」→「Bluetooth」で解除できます。
 - **メール。** 問い合わせをいただいた場合、アドレスと内容は返信のためだけに使います。
 
 問い合わせ先: [info@cremarch.com](mailto:info@cremarch.com)
