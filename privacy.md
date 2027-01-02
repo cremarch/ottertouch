@@ -1,6 +1,6 @@
 # Privacy Policy / プライバシーポリシー
 
-Effective January 2, 2027 / 2027年1月2日 施行
+Effective January 3, 2027 / 2027年1月3日 施行
 
 ## English
 
