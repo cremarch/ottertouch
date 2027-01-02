@@ -24,13 +24,13 @@ Requires iOS 18 or later. Keep the app open while you use it. Next time, it reco
 | Slide two fingers / tap | Scroll / right-click | Same |
 | Pinch | Zoom | Same |
 | Three fingers up / down | Home / none | Show spaces / show the app's windows |
-| Three fingers left or right | Switch apps | Switch spaces |
+| Three fingers left or right | Open the app switcher | Switch spaces |
 
 **Expand** hides the buttons. Tap with four fingers to bring them back.
 
 ## Good to know
 
-- **Zoom and three-finger gestures** are sent as keyboard shortcuts, so some apps may not respond to them.
+- **Zoom** is sent as a keyboard shortcut, so some apps may not respond to it. On Mac, three-finger gestures use the shortcuts set in System Settings → Keyboard.
 - **The keyboard** sends letters, numbers and symbols. For other languages, use the input method on your iPad or Mac.
 - **A future iOS update** could stop OtterTouch from connecting until the app is updated.
 
